@@ -1,0 +1,462 @@
+{
+  "appgroup_id": "693160929f4f6a9db0ad5266",
+  "appgroup_name": "Startup Scouting",
+  "apps": {
+    "startup_verwaltung": {
+      "app_id": "6931606d415f5d471b393888",
+      "name": "Startup-Verwaltung",
+      "controls": {
+        "company_name": {
+          "identifier": "company_name",
+          "label": "Firmenname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "founding_year": {
+          "identifier": "founding_year",
+          "label": "Gr\u00fcndungsjahr",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "country": {
+          "identifier": "country",
+          "label": "Land",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "city": {
+          "identifier": "city",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "website": {
+          "identifier": "website",
+          "label": "Website",
+          "type": "string",
+          "subtype": "url",
+          "fulltype": "string/url"
+        },
+        "contact_email": {
+          "identifier": "contact_email",
+          "label": "Kontakt E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "contact_phone": {
+          "identifier": "contact_phone",
+          "label": "Kontakt Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "company_stage": {
+          "identifier": "company_stage",
+          "label": "Unternehmensstadium",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "idea": "Ideenphase",
+            "preseed": "Pre-Seed",
+            "seed": "Seed",
+            "early": "Early Stage",
+            "growth": "Growth Stage",
+            "late": "Late Stage",
+            "scaleup": "Scale-up"
+          }
+        },
+        "employee_count": {
+          "identifier": "employee_count",
+          "label": "Mitarbeiteranzahl",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "range_1_10": "1-10",
+            "range_11_50": "11-50",
+            "range_51_200": "51-200",
+            "range_201_500": "201-500",
+            "range_500_plus": "500+"
+          }
+        },
+        "funding_status": {
+          "identifier": "funding_status",
+          "label": "Finanzierungsstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "bootstrapped": "Bootstrapped",
+            "angel": "Angel-finanziert",
+            "vc": "VC-finanziert",
+            "series_a": "Serie A",
+            "series_b": "Serie B",
+            "series_c_plus": "Serie C+",
+            "unknown": "Unbekannt"
+          }
+        },
+        "company_description": {
+          "identifier": "company_description",
+          "label": "Kurzbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "scouting_aktivitaeten": {
+      "app_id": "6931606ee0b0ef4c591f915c",
+      "name": "Scouting-Aktivit\u00e4ten",
+      "controls": {
+        "activity_date": {
+          "identifier": "activity_date",
+          "label": "Aktivit\u00e4tsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "scout_firstname": {
+          "identifier": "scout_firstname",
+          "label": "Scout Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "scout_lastname": {
+          "identifier": "scout_lastname",
+          "label": "Scout Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "startup_scouted": {
+          "identifier": "startup_scouted",
+          "label": "Gescoutetes Startup",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6931606d415f5d471b393888"
+        },
+        "interaction_type": {
+          "identifier": "interaction_type",
+          "label": "Interaktionsart",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "conference": "Konferenz/Messe",
+            "online_research": "Online-Recherche",
+            "referral": "Empfehlung",
+            "direct_contact": "Direktkontakt",
+            "pitch_event": "Pitch Event",
+            "demo_day": "Demo Day",
+            "phone_call": "Telefonat",
+            "video_call": "Video-Call",
+            "other": "Sonstige"
+          }
+        },
+        "evaluation_notes": {
+          "identifier": "evaluation_notes",
+          "label": "Bewertungsnotizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "innovation_score": {
+          "identifier": "innovation_score",
+          "label": "Innovationsbewertung",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "lookup_data": {
+            "score_1": "1 - Sehr niedrig",
+            "score_2": "2 - Niedrig",
+            "score_3": "3 - Mittel",
+            "score_4": "4 - Hoch",
+            "score_5": "5 - Sehr hoch"
+          }
+        },
+        "market_fit_assessment": {
+          "identifier": "market_fit_assessment",
+          "label": "Market-Fit Einsch\u00e4tzung",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "lookup_data": {
+            "fit_1": "1 - Sehr schlecht",
+            "fit_2": "2 - Schlecht",
+            "fit_3": "3 - Mittel",
+            "fit_4": "4 - Gut",
+            "fit_5": "5 - Sehr gut"
+          }
+        },
+        "follow_up_actions": {
+          "identifier": "follow_up_actions",
+          "label": "Follow-up Ma\u00dfnahmen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "priority_level": {
+          "identifier": "priority_level",
+          "label": "Priorit\u00e4t",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "low": "Niedrig",
+            "medium": "Mittel",
+            "high": "Hoch",
+            "critical": "Sehr hoch"
+          }
+        }
+      }
+    },
+    "loesungen": {
+      "app_id": "6931606e800b36a42d8738ef",
+      "name": "L\u00f6sungen",
+      "controls": {
+        "startup_reference": {
+          "identifier": "startup_reference",
+          "label": "Startup",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6931606d415f5d471b393888"
+        },
+        "solution_name": {
+          "identifier": "solution_name",
+          "label": "L\u00f6sungsname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "solution_description": {
+          "identifier": "solution_description",
+          "label": "L\u00f6sungsbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "target_market": {
+          "identifier": "target_market",
+          "label": "Zielmarkt",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "value_proposition": {
+          "identifier": "value_proposition",
+          "label": "Alleinstellungsmerkmal",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "technology_used": {
+          "identifier": "technology_used",
+          "label": "Verwendete Technologie",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "maturity_level": {
+          "identifier": "maturity_level",
+          "label": "Reifegrad",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "prototype": "Prototyp",
+            "mvp": "MVP",
+            "beta": "Beta",
+            "market_ready": "Marktreif",
+            "established": "Etabliert",
+            "concept": "Konzept"
+          }
+        },
+        "market_segments": {
+          "identifier": "market_segments",
+          "label": "Marktsegmente",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/69316066e0b18bdfa5255892"
+        }
+      }
+    },
+    "startup_erfassung": {
+      "app_id": "6931606fdcc2e78a686df832",
+      "name": "Startup-Erfassung",
+      "controls": {
+        "new_company_name": {
+          "identifier": "new_company_name",
+          "label": "Firmenname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "new_website": {
+          "identifier": "new_website",
+          "label": "Website",
+          "type": "string",
+          "subtype": "url",
+          "fulltype": "string/url"
+        },
+        "new_country": {
+          "identifier": "new_country",
+          "label": "Land",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "new_city": {
+          "identifier": "new_city",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "new_company_stage": {
+          "identifier": "new_company_stage",
+          "label": "Unternehmensstadium",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "idea": "Ideenphase",
+            "preseed": "Pre-Seed",
+            "seed": "Seed",
+            "early": "Early Stage",
+            "growth": "Growth Stage",
+            "late": "Late Stage",
+            "scaleup": "Scale-up"
+          }
+        },
+        "new_company_description": {
+          "identifier": "new_company_description",
+          "label": "Kurzbeschreibung Startup",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "new_solution_name": {
+          "identifier": "new_solution_name",
+          "label": "L\u00f6sungsname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "new_solution_description": {
+          "identifier": "new_solution_description",
+          "label": "L\u00f6sungsbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "new_value_proposition": {
+          "identifier": "new_value_proposition",
+          "label": "Alleinstellungsmerkmal",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "new_market_segments": {
+          "identifier": "new_market_segments",
+          "label": "Marktsegmente",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/69316066e0b18bdfa5255892"
+        },
+        "discovery_date": {
+          "identifier": "discovery_date",
+          "label": "Entdeckungsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "discovered_by_firstname": {
+          "identifier": "discovered_by_firstname",
+          "label": "Entdecker Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "discovered_by_lastname": {
+          "identifier": "discovered_by_lastname",
+          "label": "Entdecker Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    },
+    "marktsegmente": {
+      "app_id": "69316066e0b18bdfa5255892",
+      "name": "Marktsegmente",
+      "controls": {
+        "segment_name": {
+          "identifier": "segment_name",
+          "label": "Segmentname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "industry_category": {
+          "identifier": "industry_category",
+          "label": "Branchenkategorie",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "segment_description": {
+          "identifier": "segment_description",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "technology_focus": {
+          "identifier": "technology_focus",
+          "label": "Technologiefokus",
+          "type": "multiplelookup",
+          "subtype": "checkbox",
+          "fulltype": "multiplelookup/checkbox",
+          "lookup_data": {
+            "ml": "Machine Learning",
+            "blockchain": "Blockchain",
+            "iot": "Internet of Things",
+            "cloud": "Cloud Computing",
+            "bigdata": "Big Data",
+            "robotics": "Robotics",
+            "ar": "Augmented Reality",
+            "vr": "Virtual Reality",
+            "biotech": "Biotechnologie",
+            "nanotech": "Nanotechnologie",
+            "quantum": "Quantencomputing",
+            "mobile_network": "5G/6G",
+            "cybersecurity": "Cybersecurity",
+            "other": "Sonstige",
+            "ai": "K\u00fcnstliche Intelligenz"
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Startup-Verwaltung",
+      "Scouting-Aktivit\u00e4ten",
+      "L\u00f6sungen",
+      "Startup-Erfassung",
+      "Marktsegmente"
+    ]
+  }
+}
